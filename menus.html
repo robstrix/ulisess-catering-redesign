@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menus | Ulisess Catering</title>
+    <meta name="description" content="Explore Ulisess Catering menus: Mexican, Italian, Seafood, BBQ, Mediterranean buffets, reception stations, and more. Made from scratch with fresh local organic ingredients.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #FAF7F2;
+            --warm-white: #FFFFFF;
+            --charcoal: #451400;
+            --terracotta: #AC2318;
+            --olive: #6B4E3D;
+            --gold: #B68207;
+            --soft-gray: #E8E0D8;
+            --text: #3A2A1F;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Nunito', sans-serif; color: var(--text); background: var(--cream); line-height: 1.6; }
+        h1, h2, h3, h4 { font-family: 'Oswald', sans-serif; font-weight: 600; color: var(--charcoal); text-transform: uppercase; letter-spacing: 0.5px; }
+        a { text-decoration: none; color: inherit; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        nav { position: sticky; top: 0; background: rgba(250,247,242,0.95); backdrop-filter: blur(10px); z-index: 100; border-bottom: 1px solid var(--soft-gray); }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+        .logo { font-family: 'Oswald', sans-serif; font-size: 1.9rem; font-weight: 700; color: var(--terracotta); letter-spacing: 1px; text-transform: uppercase; }
+        .nav-links { display: flex; gap: 30px; align-items: center; }
+        .nav-links a { font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--terracotta); }
+        .btn { display: inline-block; padding: 14px 28px; background: var(--terracotta); color: white; border-radius: 4px; font-weight: 500; transition: all 0.3s; border: none; cursor: pointer; }
+        .btn:hover { background: #8B1C14; }
+        .mobile-menu { display: none; background: none; border: none; font-size: 1.8rem; color: var(--charcoal); cursor: pointer; }
+        .nav-links.active { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--cream); padding: 20px; border-bottom: 1px solid var(--soft-gray); gap: 15px; }
+        .page-header { padding: 80px 0 40px; text-align: center; }
+        .page-header h1 { font-size: 3.2rem; }
+        .menu-section { margin-bottom: 70px; }
+        .menu-section h2 { font-size: 2.2rem; margin-bottom: 25px; color: var(--terracotta); border-bottom: 3px solid var(--terracotta); padding-bottom: 8px; display: inline-block; }
+        .menu-item { background: white; padding: 25px; margin-bottom: 15px; border-radius: 6px; border-left: 4px solid var(--gold); }
+        .menu-item h3 { margin-bottom: 8px; font-size: 1.3rem; }
+        .price { float: right; color: var(--terracotta); font-weight: 700; }
+        .note { font-size: 0.95rem; color: #666; margin-top: 8px; }
+        footer { background: #2E0F00; color: #ddd; padding: 40px 0 20px; margin-top: 60px; }
+        .footer-bottom { text-align: center; border-top: 1px solid #444; padding-top: 20px; font-size: 0.9rem; }
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-menu { display: block; }
+            .page-header h1 { font-size: 2.4rem; }
+            .price { float: none; display: block; margin-top: 5px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Ulisess Catering</a>
+            <div class="nav-links">
+                <a href="index.html#about">About</a>
+                <a href="index.html#services">Services</a>
+                <a href="menus.html">Menus</a>
+                <a href="index.html#gallery">Gallery</a>
+                <a href="index.html#contact" class="btn">Request a Quote</a>
+            </div>
+            <button class="mobile-menu" id="mobileToggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Menus</h1>
+            <p style="max-width: 650px; margin: 15px auto 0; font-size: 1.15rem;">All items made from scratch with fresh, local, organic California-grown ingredients. Pricing per person where noted. Custom menus available.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="menu-section">
+            <h2>Buffets</h2>
+            <div class="menu-item">
+                <h3>Mexican Buffet <span class="price">$34</span></h3>
+                <p>Beef fajitas (outside skirt steak, bell peppers & onions), pork carnitas, chicken enchiladas with tomatillo sauce, Mexican rice, refried pinto beans, Caesar salad, mixed greens cilantro-lime salad, fruit tray, corn & flour tortillas, salsa, jalapeños, sour cream.</p>
+            </div>
+            <div class="menu-item">
+                <h3>Italian Buffet <span class="price">$38</span></h3>
+                <p>Roast veal with scallopini sauce, chicken piccata with caper cream sauce, penne rigatoni with sun-dried tomatoes, prosciutto & Alfredo, basil rice, sautéed seasonal vegetables, cheese ravioli with marinara, Caesar salad, mixed green salad, garlic bread & dinner rolls.</p>
+            </div>
+            <div class="menu-item">
+                <h3>Mediterranean Buffet <span class="price">$35</span></h3>
+                <p>Grilled chicken with black olives & cherry tomatoes, grilled portobello & eggplant, penne with asparagus & spinach, rice pilaf, fruit tray, Caesar salad, spring salad mix, dinner rolls.</p>
+            </div>
+            <div class="menu-item">
+                <h3>BBQ Buffet <span class="price">$35</span></h3>
+                <p>Baby back ribs, BBQ tri-tips, grilled chicken breast with teriyaki, hot link sausage, corn on the cob, potato salad, pear salad, fruit tray.</p>
+            </div>
+            <div class="menu-item">
+                <h3>Stephanie Buffet <span class="price">$48</span></h3>
+                <p>Prime rib, stuffed chicken breast (spinach, sun-dried tomatoes, cheese, chipotle cream), salmon with lemon dill, crab fettuccini Alfredo, basmati rice, seasonal vegetables, fruit tray, Caesar & mixed greens salads, dinner rolls.</p>
+            </div>
+            <div class="menu-item">
+                <h3>Seafood Buffet <span class="price">$55</span></h3>
+                <p>Salmon with lemon dill sauce, halibut steak with chardonnay reduction, linguini with clam, shrimp & crabmeat, saffron basmati rice with shrimp, fruit tray, Caesar salad, lime cilantro salad, dinner rolls.</p>
+            </div>
+            <div class="menu-item">
+                <h3>Corporate Buffet <span class="price">$30</span></h3>
+                <p>Salmon crostini platter, Aurora asparagus platter, chicken skewers, crab cakes, quiche, pot stickers, assortment of cookies, beverages & coffee station.</p>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <h2>Reception Stations</h2>
+            <p class="note" style="margin-bottom: 20px;">Priced per person. Perfect for cocktail hours and gatherings.</p>
+            <div class="menu-item"><h3>Chilled Jumbo Shrimp <span class="price">$7</span></h3><p>Spicy cocktail sauce, lemon wedges, Tabasco</p></div>
+            <div class="menu-item"><h3>Crab Cakes <span class="price">$10</span></h3><p>Crab meat with Old Bay seasoning</p></div>
+            <div class="menu-item"><h3>Pasta Station <span class="price">$6</span></h3><p>Four cheese tortellini with cream sauce & penne with pomodoro</p></div>
+            <div class="menu-item"><h3>Imported & Domestic Cheese <span class="price">$5.50</span></h3><p>Seasonal fruits and berries, bread and crackers</p></div>
+            <div class="menu-item"><h3>Grilled Vegetable Platter <span class="price">$5</span></h3><p>Eggplant, asparagus, bell pepper, mushrooms, carrots, zucchini</p></div>
+            <div class="menu-item"><h3>Smoked Salmon Crostini <span class="price">$5</span></h3></div>
+            <div class="menu-item"><h3>Aurora Asparagus Platter <span class="price">$5</span></h3><p>Prosciutto wrapped asparagus with lime mayonnaise drizzle</p></div>
+        </div>
+
+        <div class="menu-section">
+            <h2>Breakfast</h2>
+            <div class="menu-item">
+                <h3>Continental Breakfast Buffet <span class="price">$23.95</span></h3>
+                <p>Smoked salmon and bagels, assortment of pastries, fruit tray, cereals and yogurts, coffee, tea, and fresh juices.</p>
+            </div>
+            <div class="menu-item">
+                <h3>San Francisco Breakfast <span class="price">$24.95</span></h3>
+                <p>Scrambled eggs, country potatoes, French toast, vegetarian scrambled eggs, fruit tray, pastries, bread with butter and jelly.</p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin: 50px 0;">
+            <p style="margin-bottom: 20px; font-size: 1.1rem;">All prices subject to 18% service charge and applicable sales tax. Custom menus and sit-down dinners available.</p>
+            <a href="index.html#contact" class="btn">Request a Quote</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ulisess Catering. Family-owned since 1998.</p>
+                <p style="margin-top: 8px;"><a href="index.html">← Back to Home</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobileToggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
