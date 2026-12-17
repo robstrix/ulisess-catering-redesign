@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Areas | Ulisess Catering</title>
+    <meta name="description" content="Ulisess Catering proudly serves the San Francisco Bay Area. We are exploring opportunities to expand into California’s Central Valley including Stockton, Modesto, Tracy, Manteca, and Turlock.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #FAF7F2;
+            --warm-white: #FFFFFF;
+            --charcoal: #451400;
+            --terracotta: #AC2318;
+            --olive: #6B4E3D;
+            --gold: #B68207;
+            --soft-gray: #E8E0D8;
+            --text: #3A2A1F;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Nunito', sans-serif; color: var(--text); background: var(--cream); line-height: 1.6; }
+        h1, h2, h3 { font-family: 'Oswald', sans-serif; font-weight: 600; color: var(--charcoal); text-transform: uppercase; letter-spacing: 0.5px; }
+        a { text-decoration: none; color: inherit; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        nav { position: sticky; top: 0; background: rgba(250,247,242,0.95); backdrop-filter: blur(10px); z-index: 100; border-bottom: 1px solid var(--soft-gray); }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+        .logo { font-family: 'Oswald', sans-serif; font-size: 1.9rem; font-weight: 700; color: var(--terracotta); letter-spacing: 1px; text-transform: uppercase; }
+        .nav-links { display: flex; gap: 30px; align-items: center; }
+        .nav-links a { font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--terracotta); }
+        .btn { display: inline-block; padding: 14px 28px; background: var(--terracotta); color: white; border-radius: 4px; font-weight: 500; transition: all 0.3s; }
+        .btn:hover { background: #8B1C14; }
+        .mobile-menu { display: none; background: none; border: none; font-size: 1.8rem; color: var(--charcoal); cursor: pointer; }
+        .nav-links.active { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--cream); padding: 20px; border-bottom: 1px solid var(--soft-gray); gap: 15px; }
+        .page-header { padding: 80px 0 40px; text-align: center; }
+        .page-header h1 { font-size: 3rem; }
+        .area-block { background: white; padding: 40px; margin-bottom: 30px; border-radius: 8px; }
+        .area-block h2 { color: var(--terracotta); margin-bottom: 15px; font-size: 1.8rem; }
+        .cities { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+        .city { background: var(--soft-gray); padding: 8px 16px; border-radius: 50px; font-weight: 500; }
+        footer { background: #2E0F00; color: #ddd; padding: 40px 0 20px; margin-top: 40px; }
+        .footer-bottom { text-align: center; border-top: 1px solid #444; padding-top: 20px; }
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-menu { display: block; }
+            .page-header h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Ulisess Catering</a>
+            <div class="nav-links">
+                <a href="index.html#about">About</a>
+                <a href="menus.html">Menus</a>
+                <a href="service-areas.html">Service Areas</a>
+                <a href="index.html#gallery">Gallery</a>
+                <a href="index.html#contact" class="btn">Request a Quote</a>
+            </div>
+            <button class="mobile-menu" id="mobileToggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Service Areas</h1>
+            <p style="max-width: 650px; margin: 15px auto 0; font-size: 1.15rem;">Proudly serving the San Francisco Bay Area since 1998. Exploring opportunities to expand into California’s Central Valley.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="area-block">
+            <h2>San Francisco Bay Area</h2>
+            <p>We have been catering events throughout the Bay Area and Northern California for over 25 years. Our established service area includes:</p>
+            <div class="cities">
+                <span class="city">San Francisco</span>
+                <span class="city">South San Francisco</span>
+                <span class="city">Peninsula</span>
+                <span class="city">San Mateo</span>
+                <span class="city">Oakland</span>
+                <span class="city">Contra Costa County</span>
+                <span class="city">Sacramento County</span>
+                <span class="city">Northern California</span>
+            </div>
+            <p>From intimate family gatherings to large weddings and corporate events, we bring fresh, from-scratch cuisine and reliable service to the Bay Area.</p>
+        </div>
+
+        <div class="area-block">
+            <h2>Central Valley Opportunities</h2>
+            <p>We are exploring the possibility of expanding our catering services into California’s Central Valley. If you are planning an event in any of the following communities, please contact us to discuss availability and logistics:</p>
+            <div class="cities">
+                <span class="city">Stockton</span>
+                <span class="city">Modesto</span>
+                <span class="city">Tracy</span>
+                <span class="city">Manteca</span>
+                <span class="city">Turlock</span>
+                <span class="city">Surrounding Central Valley</span>
+            </div>
+            <p><strong>Note:</strong> We do not currently claim regular service in every Central Valley city. Availability depends on the event date, size, and location. Reach out and we will let you know what is possible.</p>
+            <div style="margin-top: 25px;">
+                <a href="index.html#contact" class="btn">Inquire About Your Event</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ulisess Catering. Family-owned since 1998.</p>
+                <p style="margin-top: 8px;"><a href="index.html">← Back to Home</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobileToggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
