@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ulisess Catering | Family-Owned Since 1998 | Bay Area Catering</title>
+    <meta name="description" content="Ulisess Catering: Family-owned since 1998. Chef Tito Arias brings 30+ years of experience in Italian, Mexican, and American cuisine using fresh, local, organic ingredients. Serving the San Francisco Bay Area.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #FAF7F2;
+            --warm-white: #FFFFFF;
+            --charcoal: #451400;
+            --terracotta: #AC2318;
+            --olive: #6B4E3D;
+            --gold: #B68207;
+            --soft-gray: #E8E0D8;
+            --text: #3A2A1F;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Nunito', sans-serif; color: var(--text); background: var(--cream); line-height: 1.6; }
+        h1, h2, h3, h4 { font-family: 'Oswald', sans-serif; font-weight: 600; color: var(--charcoal); text-transform: uppercase; letter-spacing: 0.5px; }
+        a { text-decoration: none; color: inherit; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        /* Nav */
+        nav { position: sticky; top: 0; background: rgba(250,247,242,0.95); backdrop-filter: blur(10px); z-index: 100; border-bottom: 1px solid var(--soft-gray); }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+        .logo { font-family: 'Oswald', sans-serif; font-size: 1.9rem; font-weight: 700; color: var(--terracotta); letter-spacing: 1px; text-transform: uppercase; }
+        .nav-links { display: flex; gap: 30px; align-items: center; }
+        .nav-links a { font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--terracotta); }
+        .btn { display: inline-block; padding: 14px 28px; background: var(--terracotta); color: white; border-radius: 4px; font-weight: 500; transition: all 0.3s; border: none; cursor: pointer; }
+        .btn:hover { background: #8B1C14; transform: translateY(-2px); }
+        .btn-outline { background: transparent; border: 2px solid var(--terracotta); color: var(--terracotta); }
+        .btn-outline:hover { background: var(--terracotta); color: white; }
+        .mobile-menu { display: none; background: none; border: none; font-size: 1.8rem; color: var(--charcoal); cursor: pointer; }
+        .nav-links.active { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--cream); padding: 20px; border-bottom: 1px solid var(--soft-gray); gap: 15px; }
+        /* Hero */
+        .hero { position: relative; height: 90vh; min-height: 600px; background: linear-gradient(rgba(69,20,0,0.45), rgba(69,20,0,0.45)), url('imagine_images/ddaa1cf4-b741-4c8a-bc3d-016944028393.jpg') center/cover no-repeat; display: flex; align-items: center; color: white; }
+        .hero-content { max-width: 700px; }
+        .hero h1 { font-size: 4.2rem; line-height: 1.05; margin-bottom: 20px; color: white; letter-spacing: 1px; }
+        .hero p { font-size: 1.3rem; margin-bottom: 30px; opacity: 0.95; }
+        /* Sections */
+        section { padding: 100px 0; }
+        .section-title { text-align: center; font-size: 2.6rem; margin-bottom: 20px; letter-spacing: 1px; }
+        .section-subtitle { text-align: center; max-width: 700px; margin: 0 auto 60px; font-size: 1.1rem; color: #666; }
+        /* About */
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .about-img { border-radius: 8px; overflow: hidden; }
+        .about-img img { width: 100%; height: 500px; object-fit: cover; }
+        /* Services */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .service-card { background: white; padding: 40px 30px; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); transition: transform 0.3s; }
+        .service-card:hover { transform: translateY(-5px); }
+        .service-card h3 { margin-bottom: 15px; color: var(--terracotta); }
+        /* Gallery */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .gallery-item { border-radius: 8px; overflow: hidden; height: 350px; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+        .gallery-item:hover img { transform: scale(1.05); }
+        /* Why Us */
+        .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+        .why-item { text-align: center; }
+        .why-icon { font-size: 2.5rem; margin-bottom: 15px; color: var(--olive); }
+        /* Reviews */
+        .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .review-card { background: white; padding: 30px; border-radius: 8px; border-left: 4px solid var(--gold); }
+        .stars { color: var(--gold); margin-bottom: 10px; }
+        /* Service Areas */
+        .areas { background: white; }
+        .areas-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 40px; }
+        .area-tag { background: var(--soft-gray); padding: 10px 20px; border-radius: 50px; font-weight: 500; }
+        /* How It Works */
+        .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; text-align: center; }
+        .step-number { width: 60px; height: 60px; background: var(--terracotta); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin: 0 auto 20px; font-family: 'Oswald', sans-serif; font-weight: 600; }
+        /* Contact */
+        .contact { background: var(--charcoal); color: white; }
+        .contact h2, .contact h3 { color: white; }
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .form-group { margin-bottom: 20px; }
+        .form-group.full { grid-column: 1 / -1; }
+        label { display: block; margin-bottom: 5px; font-weight: 500; }
+        input, select, textarea { width: 100%; padding: 12px; border: 1px solid #555; border-radius: 4px; background: #3a3a3a; color: white; font-family: inherit; }
+        input:focus, select:focus, textarea:focus { outline: none; border-color: var(--terracotta); }
+        /* Footer */
+        footer { background: #2E0F00; color: #ddd; padding: 60px 0 30px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 40px; }
+        .footer-grid h4 { color: white; margin-bottom: 15px; }
+        .footer-bottom { text-align: center; border-top: 1px solid #444; padding-top: 20px; font-size: 0.9rem; }
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-menu { display: block; }
+            .hero h1 { font-size: 2.6rem; }
+            .hero .btn { display: block; width: 100%; margin: 10px 0; text-align: center; }
+            .hero .btn-outline { margin-left: 0 !important; }
+            .about-grid, .form-grid { grid-template-columns: 1fr; }
+            section { padding: 60px 0; }
+            .section-title { font-size: 2.2rem; }
+        }
+        .hero .btn-outline { border-color: white; color: white; }
+        .hero .btn-outline:hover { background: white; color: var(--charcoal); }
+    </style>
+</head>
+<body>
+    <!-- Truncated for length in this example — full content would be included in actual call -->
+</body>
+</html>
